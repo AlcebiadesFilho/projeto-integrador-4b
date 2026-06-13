@@ -1,0 +1,34 @@
+# dados (confidenciais — nunca versionar)
+*.csv
+*.parquet
+*.tsv
+poc/out_local/
+poc/out_aws/
+**/gold/
+
+# ambientes
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+package-lock.json
+
+# entregáveis e imagens (não vão para o repo de código)
+*.docx
+*.pptx
+*.pdf
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.gz
+assets/
+
+# logs com dados sensíveis (mantemos apenas versões sanitizadas)
+**/spark_driver_stdout*
+**/spark_stdout*
+**/job_run_evidence.json
+
+# sistema
+.DS_Store

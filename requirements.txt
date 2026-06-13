@@ -1,0 +1,13 @@
+# PoC roda em Python 3.12 + Java 17+ (Apache Spark)
+pyspark>=3.5
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+pyarrow
+adjustText
+# geração de entregáveis
+python-docx
+pypdf
+# AWS: usa o AWS CLI v2 (instalado separadamente) com um profile SSO configurado

@@ -1,0 +1,8 @@
+{
+    "state": "SUCCESS",
+    "name": "pi4b-temas-recorrentes",
+    "releaseLabel": "emr-7.5.0",
+    "duration_s": 95,
+    "vcpuHour": 0.327,
+    "memHour": 0.855
+}
